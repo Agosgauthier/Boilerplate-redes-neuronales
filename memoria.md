@@ -4,7 +4,7 @@
 
 Este proyecto es un boilerplate académico para el desarrollo de redes neuronales, modelos de inteligencia artificial y agentes de inteligencia artificial.
 
-El objetivo es disponer de una base organizada y reutilizable sobre la cual se puedan desarrollar futuros modelos, experimentos y agentes.
+El objetivo es disponer de una base organizada, reutilizable y preparada para futuros desarrollos.
 
 ---
 
@@ -20,11 +20,14 @@ Actualmente se dispone de:
 - Archivo `README.md`.
 - Archivo `AGENT.md`.
 - Archivo `memoria.md`.
+- Archivo `comandos.md`.
+- Archivo `Skill.md`.
 - Archivo `src/train.py`.
-- Estructura inicial para configuraciones, datos, modelos, notebooks y pruebas.
+- Carpetas para configuraciones, datos, modelos, notebooks y pruebas.
 - Repositorio Git local.
+- Repositorio remoto en GitHub.
 
-Todavía no existe un modelo de red neuronal implementado de forma definitiva.
+Todavía no existe un modelo de red neuronal definitivo implementado.
 
 ---
 

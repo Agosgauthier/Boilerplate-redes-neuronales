@@ -57,5 +57,9 @@ Boilerplate-redes-neuronales/
 │   └── .gitkeep
 │
 ├── .gitignore
+├── AGENT.md
+├── comandos.md
+├── memoria.md
 ├── README.md
-└── requirements.txt
+├── requirements.txt 
+└── Skill.md

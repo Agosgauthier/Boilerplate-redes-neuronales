@@ -155,10 +155,15 @@ La configuración actual es:
 
 ```text
 Framework: TensorFlow / Keras
+
 Optimizador: Adam
+
 Función de pérdida: Binary Crossentropy
+
 Épocas: 20
+
 Batch size: 32
+
 Validation split: 10 %
 ```
 
@@ -172,7 +177,7 @@ python src/train.py
 
 ## Resultado del entrenamiento
 
-La primera versión del modelo obtuvo:
+La primera versión del modelo obtuvo en el entorno local:
 
 ```text
 Precisión en prueba: 0.9548
@@ -189,7 +194,7 @@ models/phishing_model.keras
 
 ## Resultado de la evaluación
 
-La evaluación completa produjo:
+La evaluación completa en el entorno local produjo:
 
 ```text
 Accuracy:  0.9548
@@ -313,7 +318,9 @@ El proyecto utiliza un entorno virtual:
 
 El entorno se utiliza para instalar y ejecutar las dependencias del proyecto.
 
-Según la consigna académica, el entorno de ejecución final del código será **CodeLab**.
+Según la consigna académica, el entorno de ejecución final del código es **CodeLab**.
+
+Durante el desarrollo y las pruebas se utilizó además Google Colab para comprobar la ejecución del proyecto en un entorno en la nube.
 
 ---
 
@@ -348,16 +355,9 @@ Cada nueva versión deberá compararse con la anterior utilizando las mismas mé
 
 ## Próximos pasos
 
-Quedan por verificar y completar:
+El desarrollo principal del proyecto ya fue completado.
 
-```text
-- Ejecutar y comprobar las pruebas de tests/test_train.py.
-- Revisar requirements.txt para incluir las dependencias utilizadas.
-- Revisar comandos y documentación.
-- Verificar Git y GitHub.
-- Comprobar la ejecución en CodeLab.
-- Realizar cualquier mejora necesaria después de la evaluación final.
-```
+Queda como trabajo futuro realizar nuevas iteraciones de la arquitectura en caso de que se busque mejorar las métricas obtenidas.
 
 ---
 
@@ -382,7 +382,7 @@ El modelo actual utiliza:
 1 salida
 ```
 
-y obtuvo:
+y obtuvo en el entorno local:
 
 ```text
 95.48 % de accuracy
@@ -390,3 +390,41 @@ y obtuvo:
 ```
 
 La red neuronal actual debe considerarse la **versión inicial funcional del modelo**.
+
+---
+
+## Ejecución en Google Colab
+
+El proyecto también fue probado en Google Colab utilizando el repositorio de GitHub.
+
+Se comprobó:
+
+* Clonado del repositorio.
+* Instalación de dependencias.
+* Funcionamiento de TensorFlow.
+* Lectura del dataset.
+* Creación de la arquitectura.
+* Entrenamiento durante 20 épocas.
+* Evaluación del modelo.
+
+Resultados obtenidos en Google Colab:
+
+```text
+Accuracy:  0.9557
+Precision: 0.9457
+Recall:    0.9764
+F1-score:  0.9608
+```
+
+Matriz de confusión:
+
+```text
+[[ 911   69]
+ [  29 1202]]
+```
+
+El modelo pudo entrenarse y evaluarse correctamente en Google Colab.
+
+Los resultados obtenidos fueron similares a los del entorno local, confirmando que el proyecto puede ejecutarse correctamente en ambos entornos.
+
+El entorno de Colab mostró un mensaje relacionado con CUDA/GPU, pero este no impidió la ejecución. El entrenamiento y la evaluación finalizaron correctamente utilizando el entorno de ejecución disponible.

@@ -272,3 +272,37 @@ La información sobre el desarrollo, funcionamiento y evolución del proyecto se
 * `memoria.md`
 * `comandos.md`
 * `Skill.md`
+
+## ☁️ Ejecución en Google Colab
+
+El proyecto fue probado también en **Google Colab**, utilizando el repositorio de GitHub como fuente del código.
+
+El procedimiento realizado fue:
+
+1. Clonar el repositorio desde GitHub.
+2. Instalar las dependencias del proyecto.
+3. Verificar el funcionamiento de TensorFlow.
+4. Comprobar la lectura del dataset.
+5. Ejecutar la creación de la red neuronal.
+6. Entrenar el modelo durante 20 épocas.
+7. Evaluar el modelo mediante accuracy, precision, recall y F1-score.
+
+Resultados obtenidos en Google Colab:
+
+```text
+Accuracy:  0.9557
+Precision: 0.9457
+Recall:    0.9764
+F1-score:  0.9608
+```
+
+Matriz de confusión:
+
+```text
+[[ 911   69]
+ [  29 1202]]
+```
+
+El modelo pudo entrenarse y evaluarse correctamente en Google Colab.
+
+El mensaje relacionado con CUDA/GPU no impidió la ejecución del modelo, ya que TensorFlow continuó utilizando el entorno de ejecución disponible.

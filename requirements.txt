@@ -6,3 +6,4 @@ torch
 pyyaml
 pytest
 jupyter
+tensorflow
